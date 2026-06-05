@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petshop - PetShop & Veterinária</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="container nav">
+        <div class="logo">🐾 PETSHOP</div>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="produtos.html">Produtos</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#clinica">Veterinária</a>
+            <a href="contato.html">Contato</a>
+            <a href="carrinho.html" class="cart-btn">
+                🛒 <span id="cart-count">0</span>
+            </a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Cuidando do seu pet com amor ❤️</h1>
+        <p>Petshop completo + Clínica Veterinária especializada.</p>
+        <a href="produtos.html" class="btn">Ver Produtos</a>
+    </div>
+</section>
+
+<section class="services" id="servicos">
+    <div class="container">
+        <h2>Nossos Serviços</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>🩺 Veterinária</h3>
+                <p>Consultas, vacinas e exames.</p>
+            </div>
+
+            <div class="card">
+                <h3>✂️ Banho & Tosa</h3>
+                <p>Seu pet limpo e cheiroso.</p>
+            </div>
+
+            <div class="card">
+                <h3>🍖 Rações Premium</h3>
+                <p>As melhores marcas do mercado.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="vet" id="clinica">
+    <div class="container vet-grid">
+
+        <div>
+            <img src="imagens/veterinaria.jpg" alt="Veterinária">
+        </div>
+
+        <div>
+            <h2>Clínica Veterinária Completa</h2>
+            <p>
+                Nossa equipe veterinária é especializada no cuidado com cães e gatos.
+                Atendimento humanizado, exames, vacinas e emergência.
+            </p>
+
+            <a href="https://wa.me/5591999999999" class="btn">
+                Agendar Consulta
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<section class="schedule">
+    <div class="container">
+
+        <h2>Agende Banho & Tosa 🐶</h2>
+        <p class="schedule-text">
+            Escolha o melhor horário para cuidar do seu pet.
+        </p>
+
+        <div class="schedule-box">
+
+            <input type="text" id="pet" placeholder="Nome do Pet">
+
+            <select id="service">
+                <option>Banho</option>
+                <option>Tosa</option>
+                <option>Banho + Tosa</option>
+            </select>
+
+            <input type="date" id="date">
+
+            <input type="time" id="time">
+
+            <button onclick="scheduleWhatsApp()" class="btn-whatsapp">
+                Agendar no WhatsApp
+            </button>
+
+        </div>
+
+    </div>
+</section>
+
+<section class="testimonials">
+    <div class="container">
+        <h2>O que nossos clientes dizem</h2>
+
+        <div class="cards">
+            <div class="card">
+                <p>
+                    “Atendimento excelente, minha cachorrinha foi super bem cuidada.”
+                </p>
+                <strong>— Fulano</strong>
+            </div>
+
+            <div class="card">
+                <p>
+                    “Melhor petshop da cidade, produtos de qualidade.”
+                </p>
+                <strong>— Ciclano</strong>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>© 2026 Petshop - Desenvolvido por <strong>Lucas Gusmão</strong>.</p>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

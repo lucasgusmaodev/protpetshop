@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="container nav">
+        <div class="logo">🐾 Petshop</div>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="produtos.html">Produtos</a>
+            <a href="carrinho.html" class="cart-btn">
+                🛒 <span id="cart-count">0</span>
+            </a>
+        </nav>
+    </div>
+</header>
+
+<section class="products-page">
+    <div class="container">
+        <h1>Rações Premium</h1>
+
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="imagens/racao1.jpg" alt="Ração Golden">
+
+                <h3>Ração Golden</h3>
+                <p>15kg</p>
+
+                <span>R$ 169,90</span>
+
+                <button onclick="addToCart('Ração Golden 15kg', 169.90)">
+                    Adicionar ao Carrinho
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="imagens/racao2.jpg" alt="Ração Premier">
+
+                <h3>Ração Premier</h3>
+                <p>20kg</p>
+
+                <span>R$ 249,90</span>
+
+                <button onclick="addToCart('Ração Premier 20kg', 249.90)">
+                    Adicionar ao Carrinho
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="imagens/racao3.jpg" alt="Ração Special Dog">
+
+                <h3>Ração Special Dog</h3>
+                <p>15kg</p>
+
+                <span>R$ 139,90</span>
+
+                <button onclick="addToCart('Ração Special Dog 15kg', 139.90)">
+                    Adicionar ao Carrinho
+                </button>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>

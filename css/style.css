@@ -1,0 +1,349 @@
+:root {
+    --primary: #ff7a18;
+    --dark: #1a1a1a;
+    --light: #ffffff;
+    --gray: #f5f5f5;
+    --text: #555;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: white;
+    color: var(--dark);
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+header {
+    background: white;
+    padding: 20px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--primary);
+}
+
+.hero {
+    min-height: 90vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url('../imagens/banner.jpg') center/cover;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    padding: 40px 20px;
+}
+
+.hero-content {
+    color: white;
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: var(--primary);
+    color: white;
+    padding: 14px 30px;
+    border-radius: 10px;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+.services,
+.vet,
+.testimonials,
+.products-page,
+.cart-page,
+.contact-page,
+.schedule {
+    padding: 80px 0;
+}
+
+.services h2,
+.vet h2,
+.testimonials h2,
+.products-page h1,
+.cart-page h1,
+.contact-page h1,
+.schedule h2 {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 40px;
+}
+
+.cards,
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.card,
+.product-card,
+.contact-box,
+.schedule-box {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover,
+.product-card:hover {
+    transform: translateY(-10px);
+}
+
+.product-card img,
+.vet img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.product-card h3 {
+    margin: 15px 0 10px;
+}
+
+.product-card span {
+    display: block;
+    color: var(--primary);
+    font-size: 22px;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+.product-card button,
+.btn-whatsapp {
+    width: 100%;
+    border: none;
+    background: var(--primary);
+    color: white;
+    padding: 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.product-card button:hover,
+.btn-whatsapp:hover {
+    opacity: 0.9;
+}
+
+.vet-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 50px;
+    align-items: center;
+}
+
+footer {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+#cart-items {
+    margin-bottom: 30px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f5f5f5;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    gap: 15px;
+}
+
+#total {
+    margin-bottom: 30px;
+}
+
+.contact-box {
+    line-height: 2;
+}
+
+.remove-btn {
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.remove-btn:hover {
+    background: #cc0000;
+}
+
+.schedule {
+    background: var(--gray);
+}
+
+.schedule h2 {
+    margin-bottom: 10px;
+}
+
+.schedule-text {
+    text-align: center;
+    color: var(--text);
+    margin-bottom: 40px;
+}
+
+.schedule-box {
+    max-width: 600px;
+    margin: auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.schedule-box input,
+.schedule-box select {
+    padding: 16px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+    width: 100%;
+}
+
+/* RESPONSIVIDADE */
+
+@media(max-width: 768px) {
+
+    .nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 100px 20px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .services h2,
+    .vet h2,
+    .testimonials h2,
+    .products-page h1,
+    .cart-page h1,
+    .contact-page h1,
+    .schedule h2 {
+        font-size: 30px;
+        margin-bottom: 30px;
+    }
+
+    .cards,
+    .product-grid,
+    .vet-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card,
+    .product-card,
+    .contact-box,
+    .schedule-box {
+        padding: 20px;
+    }
+
+    .cart-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .btn,
+    .btn-whatsapp,
+    .product-card button {
+        width: 100%;
+    }
+
+}
